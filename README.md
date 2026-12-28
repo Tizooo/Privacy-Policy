@@ -1,6 +1,6 @@
 # Privacy-Policy
-Last Updated: 04.07.2026<br>
-Effective: 04.07.2026
+Last Updated: 28.12.2026<br>
+Effective: 28.12.2026
 
 **Introduction**<br>
 Welcome to Tizo’s Privacy Policy. This document explains how we collect, use, disclose, and protect your personal information when you access or use our services. By using our services, you consent to the data practices described in this Privacy Policy.
@@ -47,6 +47,14 @@ We may collect personal information that you provide directly to us, such as:
 - message content and image URLs.
 - Perceptual hashes computed from images.
 - generally all data you give us access to.
+
+**Activity Statistics (Leveling bot)**<br>
+The Leveling bot counts activity so that servers and their members can see statistics about it.
+- What we count: the number of messages, reactions and voice minutes per member, server and channel, how many of the voice minutes were muted or alone, how often emojis are used on a server, and how many members join and leave.
+- What we save: only these sums, together with the user, server and channel id and the day, month or hour. To count emojis, the bot reads a message when it arrives. For the statistics it never saves the text of a message or what is said in a voice channel.
+- Who can see them: members of the server the activity took place on.
+- How long: until you delete them, or until the administrators of a server delete the member data of that server.
+- Your choice: with the command `/stats-privacy` you can stop being counted at any time. This also deletes the statistics about you on all servers with the bot. Your XP and level stay the same. To make sure you are not counted again, we save your user id and the date of your choice. Totals of a server that do not show who was active are kept.
 
 **Changes to This Privacy Policy**<br>
 We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated effective date. We encourage you to review this policy periodically for any changes.
